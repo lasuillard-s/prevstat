@@ -7,7 +7,7 @@ PREView any STATic assets in your browser, instantly and securely.
 
 ![Banner](docs/banner.png)
 
-## ✨ Features
+## Features
 
 > [!IMPORTANT]
 > This project is provided as-is. We do not offer any GitHub App for installation. To use it, you will need to deploy it by yourself.
@@ -18,7 +18,7 @@ Prevstat is a GitHub App built with [Probot](https://probot.github.io/) with the
 - **Centralized installation**, no workflow to write and maintain for each repository
 - **Secure browsing**: your private repositories without exposing them publicly
 
-## ❓ How it works
+## How it works
 
 When you click the **"Details"** link, CloudFront will serve it without authentication if it is public. For private assets, you will need to authenticate via GitHub before accessing them:
 
@@ -46,14 +46,14 @@ sequenceDiagram
 
 Workflow artifact is matched by the patterns in the app configuration. You need to update your workflow to upload the artifact and update the app configuration accordingly.
 
-## 🚀 Deploying the application
+## Deploying the application
 
 > [!NOTE]
 > A GitHub App must be created before deployment so that its credentials can be supplied. After deployment, follow the linked guide to configure its webhook and OAuth callback URLs from the Terraform outputs.
 
 Please refer to the [`deploy/terraform-aws`](./deploy/terraform-aws) guide for instructions on deploying the application.
 
-## ⚙️ Configuration
+## Configuration
 
 The most important environment variables are below. See [`.env.example`](./.env.example) and [`src/config.ts`](./src/config.ts) for the full list and defaults.
 
@@ -72,11 +72,11 @@ The most important environment variables are below. See [`.env.example`](./.env.
 | `JWT_EXPIRATION_SECONDS`                      | The expiration time (in seconds) for JWT tokens.                                                                                                                                              |
 | `ARTIFACT_PATTERNS`                           | The patterns used to match workflow artifacts.                                                                                                                                                |
 
-## 💖 Contributing
+## Contributing
 
 Please refer to [CONTRIBUTING.md](./CONTRIBUTING.md) for more information about contributing to this project.
 
-## 📜 License
+## License
 
 Copyright (C) 2026 Yuchan Lee
 
